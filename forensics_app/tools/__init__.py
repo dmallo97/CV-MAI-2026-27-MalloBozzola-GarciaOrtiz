@@ -31,6 +31,7 @@ from .cnn_classification import (
 from .yolo_detection import YoloDetectionTool
 from .yolo_training import YoloTrainingTool
 from .yolo_testing import YoloTestingTool
+from .unet_segmentation import UnetSegmentationTool, UnetTrainingTool
 
 
 
@@ -73,6 +74,8 @@ def build_tool_registry() -> ToolRegistry:
             YoloDetectionTool(),
             YoloTrainingTool(),
             YoloTestingTool(),
+            UnetTrainingTool(),
+            UnetSegmentationTool(),
         ]
     )
 
