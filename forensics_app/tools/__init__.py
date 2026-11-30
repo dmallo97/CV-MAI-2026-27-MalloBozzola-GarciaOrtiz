@@ -31,6 +31,7 @@ from .cnn_classification import (
 from .yolo_detection import YoloDetectionTool
 from .yolo_training import YoloTrainingTool
 from .yolo_testing import YoloTestingTool
+from .clip_zero_shot import ClipZeroShotTool
 
 
 
@@ -73,6 +74,7 @@ def build_tool_registry() -> ToolRegistry:
             YoloDetectionTool(),
             YoloTrainingTool(),
             YoloTestingTool(),
+            ClipZeroShotTool(),
         ]
     )
 
