@@ -32,6 +32,7 @@ from .yolo_detection import YoloDetectionTool
 from .yolo_training import YoloTrainingTool
 from .yolo_testing import YoloTestingTool
 from .clip_zero_shot import ClipZeroShotTool
+from .unet_segmentation import UnetSegmentationTool, UnetTrainingTool
 
 
 
@@ -75,6 +76,8 @@ def build_tool_registry() -> ToolRegistry:
             YoloTrainingTool(),
             YoloTestingTool(),
             ClipZeroShotTool(),
+            UnetTrainingTool(),
+            UnetSegmentationTool(),
         ]
     )
 
